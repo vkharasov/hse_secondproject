@@ -1,0 +1,6 @@
+{
+  "student": {"name":"ЗАМЕНИТЕ: ваше ФИО","email":"ЗАМЕНИТЕ: ваша учебная почта","photo":"https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=85","photoAlt":"Городской пейзаж — временная иллюстрация вместо портрета","program":"ЗАМЕНИТЕ: название вашей образовательной программы","programDescription":"Добавьте 2–3 предложения о программе, учебных интересах и связи проекта с вашей учёбой.","programUrl":"https://example.com/замените-ссылку","coursework1Url":"https://github.com/ЗАМЕНИТЕ/КР1","coursework2Url":"https://github.com/ЗАМЕНИТЕ/КР2"},
+  "programLead": {"name":"ЗАМЕНИТЕ: ФИО руководителя программы","email":"ЗАМЕНИТЕ: электронная почта","photo":"https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80","photoAlt":"Временное фото до замены","pageUrl":"https://example.com/страница-руководителя"},
+  "programManager": {"name":"ЗАМЕНИТЕ: ФИО менеджера программы","email":"ЗАМЕНИТЕ: электронная почта","photo":"https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80","photoAlt":"Временное фото до замены","pageUrl":"https://example.com/страница-менеджера"},
+  "site": {"title":"Маршрут рядом","tagline":"Небольшие прогулки, которые возвращают городу его человеческий масштаб."}
+}
